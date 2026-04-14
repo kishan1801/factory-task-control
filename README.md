@@ -46,3 +46,7 @@ App runs at http://localhost:5173
 - Filters & search
 - Create/Edit task drawer
 - Charts: status, priority, timeline
+
+## Demo Video
+
+[Watch Demo](https://www.loom.com/share/e7b3dffb523d4f6bb386d84454fcaa26)
